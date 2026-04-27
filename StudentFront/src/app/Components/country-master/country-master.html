@@ -1,0 +1,55 @@
+<!-- Backdrop -->
+<div class="modal-backdrop" (click)="close()"></div>
+
+<!-- Modal Box -->
+<div class="modal-box">
+
+  <!-- Header -->
+  <div class="modal-header">
+    <h4>🌍 Country Master</h4>
+    <button class="close-btn" (click)="close()">✖</button>
+  </div>
+
+  <!-- Form -->
+  <form [formGroup]="countryForm">
+    <div class="row">
+      <div class="col-md-6">
+        <label>Country Name *</label>
+<input class="form-control" formControlName="name">      </div>
+
+      <div class="col-md-6">
+        <label>Sort Order *</label>
+        <input type="number" class="form-control" formControlName="sortOrder">
+      </div>
+    </div>
+
+    <button class="btn btn-primary mt-3" (click)="save()" type="button">
+      {{ isEdit ? 'Update' : 'Add' }}
+    </button>
+  </form>
+
+  <hr>
+
+  <!-- Table -->
+  <table class="table">
+    <thead>
+      <tr>
+        <th>Sl.No</th>
+        <th>Country</th>
+        <th>Sort Order</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let c of countries; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ c.name }}</td>
+<td>{{ c.sortOrder }}</td>
+        <td>
+          <button class="btn btn-warning btn-sm" (click)="edit(c)">Edit</button>
+<button class="btn btn-danger btn-sm" (click)="delete(c.id)">Delete</button>        </td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>

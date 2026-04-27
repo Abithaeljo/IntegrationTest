@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Abitha\\psql\\Test\\NpgsqlStudent\\StudentApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64BAC51A-D3F9-4203-A0A5-A5BEF4C4FA53}|StudentApi\\StudentApi.csproj|c:\\abitha\\psql\\test\\npgsqlstudent\\studentapi\\studentapi\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BAC51A-D3F9-4203-A0A5-A5BEF4C4FA53}|StudentApi\\StudentApi.csproj|solutionrelative:studentapi\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BAC51A-D3F9-4203-A0A5-A5BEF4C4FA53}|StudentApi\\StudentApi.csproj|c:\\abitha\\psql\\test\\npgsqlstudent\\studentapi\\studentapi\\controllers\\countrycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BAC51A-D3F9-4203-A0A5-A5BEF4C4FA53}|StudentApi\\StudentApi.csproj|solutionrelative:studentapi\\controllers\\countrycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BAC51A-D3F9-4203-A0A5-A5BEF4C4FA53}|StudentApi\\StudentApi.csproj|c:\\abitha\\psql\\test\\npgsqlstudent\\studentapi\\studentapi\\models\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BAC51A-D3F9-4203-A0A5-A5BEF4C4FA53}|StudentApi\\StudentApi.csproj|solutionrelative:studentapi\\models\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BAC51A-D3F9-4203-A0A5-A5BEF4C4FA53}|StudentApi\\StudentApi.csproj|c:\\abitha\\psql\\test\\npgsqlstudent\\studentapi\\studentapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BAC51A-D3F9-4203-A0A5-A5BEF4C4FA53}|StudentApi\\StudentApi.csproj|solutionrelative:studentapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BAC51A-D3F9-4203-A0A5-A5BEF4C4FA53}|StudentApi\\StudentApi.csproj|c:\\abitha\\psql\\test\\npgsqlstudent\\studentapi\\studentapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{64BAC51A-D3F9-4203-A0A5-A5BEF4C4FA53}|StudentApi\\StudentApi.csproj|solutionrelative:studentapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BAC51A-D3F9-4203-A0A5-A5BEF4C4FA53}|StudentApi\\StudentApi.csproj|c:\\abitha\\psql\\test\\npgsqlstudent\\studentapi\\studentapi\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BAC51A-D3F9-4203-A0A5-A5BEF4C4FA53}|StudentApi\\StudentApi.csproj|solutionrelative:studentapi\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BAC51A-D3F9-4203-A0A5-A5BEF4C4FA53}|StudentApi\\StudentApi.csproj|c:\\abitha\\psql\\test\\npgsqlstudent\\studentapi\\studentapi\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BAC51A-D3F9-4203-A0A5-A5BEF4C4FA53}|StudentApi\\StudentApi.csproj|solutionrelative:studentapi\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BAC51A-D3F9-4203-A0A5-A5BEF4C4FA53}|StudentApi\\StudentApi.csproj|c:\\abitha\\psql\\test\\npgsqlstudent\\studentapi\\studentapi\\data\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BAC51A-D3F9-4203-A0A5-A5BEF4C4FA53}|StudentApi\\StudentApi.csproj|solutionrelative:studentapi\\data\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CountryController.cs",
+              "DocumentMoniker": "C:\\Abitha\\psql\\Test\\NpgsqlStudent\\StudentApi\\StudentApi\\Controllers\\CountryController.cs",
+              "RelativeDocumentMoniker": "StudentApi\\Controllers\\CountryController.cs",
+              "ToolTip": "C:\\Abitha\\psql\\Test\\NpgsqlStudent\\StudentApi\\StudentApi\\Controllers\\CountryController.cs",
+              "RelativeToolTip": "StudentApi\\Controllers\\CountryController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAewBcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T04:48:55.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Abitha\\psql\\Test\\NpgsqlStudent\\StudentApi\\StudentApi\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "StudentApi\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Abitha\\psql\\Test\\NpgsqlStudent\\StudentApi\\StudentApi\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "StudentApi\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAcwE0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T04:30:56.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Abitha\\psql\\Test\\NpgsqlStudent\\StudentApi\\StudentApi\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "StudentApi\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Abitha\\psql\\Test\\NpgsqlStudent\\StudentApi\\StudentApi\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "StudentApi\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T04:22:18.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Country.cs",
+              "DocumentMoniker": "C:\\Abitha\\psql\\Test\\NpgsqlStudent\\StudentApi\\StudentApi\\Models\\Country.cs",
+              "RelativeDocumentMoniker": "StudentApi\\Models\\Country.cs",
+              "ToolTip": "C:\\Abitha\\psql\\Test\\NpgsqlStudent\\StudentApi\\StudentApi\\Models\\Country.cs",
+              "RelativeToolTip": "StudentApi\\Models\\Country.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T04:20:44.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Abitha\\psql\\Test\\NpgsqlStudent\\StudentApi\\StudentApi\\Program.cs",
+              "RelativeDocumentMoniker": "StudentApi\\Program.cs",
+              "ToolTip": "C:\\Abitha\\psql\\Test\\NpgsqlStudent\\StudentApi\\StudentApi\\Program.cs",
+              "RelativeToolTip": "StudentApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T04:26:42.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Db.cs",
+              "DocumentMoniker": "C:\\Abitha\\psql\\Test\\NpgsqlStudent\\StudentApi\\StudentApi\\Data\\Db.cs",
+              "RelativeDocumentMoniker": "StudentApi\\Data\\Db.cs",
+              "ToolTip": "C:\\Abitha\\psql\\Test\\NpgsqlStudent\\StudentApi\\StudentApi\\Data\\Db.cs",
+              "RelativeToolTip": "StudentApi\\Data\\Db.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T04:29:30.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Abitha\\psql\\Test\\NpgsqlStudent\\StudentApi\\StudentApi\\appsettings.json",
+              "RelativeDocumentMoniker": "StudentApi\\appsettings.json",
+              "ToolTip": "C:\\Abitha\\psql\\Test\\NpgsqlStudent\\StudentApi\\StudentApi\\appsettings.json",
+              "RelativeToolTip": "StudentApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-27T04:23:22.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Abitha\\psql\\Test\\NpgsqlStudent\\StudentApi\\StudentApi\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "StudentApi\\Models\\Student.cs",
+              "ToolTip": "C:\\Abitha\\psql\\Test\\NpgsqlStudent\\StudentApi\\StudentApi\\Models\\Student.cs",
+              "RelativeToolTip": "StudentApi\\Models\\Student.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T04:18:56.314Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+/* Card */
+.custom-card {
+  background:beige;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Title */
+.title {
+  color: #3f3d9b;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.input-box {
+  border-radius: 8px;
+  border: 1px solid #cfd3ff;
+}
+
+ .input-box:focus {
+  border-color: #3f3d9b;
+  box-shadow: 0 0 6px rgba(63,61,155,0.3);
+}
+
+
+/* Header layout */
+.header-box{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 2px solid #e0e3ff;
+  padding-bottom: 10px;
+}
+
+.country-section{
+  flex: 1;
+}
+
+.header-icons{
+  display: flex;
+  gap: 15px;
+  font-size: 24px;
+  color: #3f3d9b;
+}
+
+/* Inputs */
+label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.form-control,
+.form-select {
+  height: 40px;
+  border-radius: 8px;
+  border: 1px solid #cfd3ff;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #3f3d9b;
+  box-shadow: 0 0 6px rgba(63,61,155,0.3);
+}
+
+/* Radio & Checkbox spacing */
+.form-check-inline {
+  margin-right: 18px;
+}
+
+input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+/* Error text */
+.error {
+  color: #e74c3c;
+  font-size: 12px;
+}
+
+/* Table */
+.custom-table thead {
+  background: #3f3d9b;
+  color: white;
+}
+
+.table td, 
+.table th {
+  vertical-align: middle;
+}
+
+/* Button colors */
+.btn-primary {
+  background: green;
+  border: none;
+}
+
+.btn-warning {
+  background: #ff9f43;
+  border: none;
+}
+
+.btn-danger {
+  background: #ee5253;
+  border: none;
+}
+
+/* Gap between cards */
+.container.custom-card + .container.custom-card {
+  margin-top: 35px;
+}

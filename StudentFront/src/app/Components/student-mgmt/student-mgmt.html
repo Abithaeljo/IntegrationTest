@@ -1,0 +1,154 @@
+<div class="container mt-4 custom-card">
+
+  <!-- Header with icons -->
+ <div class="header-box">
+
+  <!-- Left : Title -->
+  <h2 class="title m-0">
+    <i class="bi bi-mortarboard-fill me-2"></i>
+    Student Management
+  </h2>
+
+  <!-- Middle : Country master -->
+  <div class="country-section">
+    <small class="text-muted">Country Master</small>
+    <button class="btn btn-light border ms-2" (click)="openCountry = true">🌍</button>
+  </div>
+
+  <!-- Right : Icons -->
+  <div class="header-icons">
+    <i class="bi bi-people-fill"></i>
+    <i class="bi bi-person-badge-fill"></i>
+    <i class="bi bi-journal-text"></i>
+  </div>
+
+
+
+</div>
+  <form [formGroup]="studentForm">
+
+<!-- Row 1 -->
+<div class="row g-4"><!-- g-4 gives space between columns -->
+
+    <!-- Row 1 -->
+    <div class="col-md-6">
+    <label>Name *</label>
+    <input #nameInput type="text" class="form-control input-box"  formControlName="name">
+            <small class="error" *ngIf="f['name'].touched && f['name'].invalid">
+          Name is required
+        </small>
+  </div>
+
+  <div class="col-md-6 mb-3">
+    <label>Mobile *</label>
+    <input type="text" class="form-control input-box" formControlName="mobile">
+    <small class="error" *ngIf="f['mobile'].touched && f['mobile'].invalid">
+          Mobile must be 10 digits, only numbers allowed
+        </small>
+  </div>
+</div>
+
+<!-- Row 2 -->
+
+  <div class="col-md-6 mb-3">
+    <label>D.O.B *</label>
+    <input type="date" class="form-control input-box" formControlName="dob">
+     <small class="error" *ngIf="f['dob'].touched && f['dob'].invalid">
+          DOB is required
+        </small>
+  </div>
+
+  <div class="col-md-6 mb-3">
+    <label>Country *</label>
+    <select class="form-select" formControlName="country">
+      <option value="">Select Country</option>
+      <option *ngFor="let c of countries" [value]="c.name">
+        {{c.name}}
+      </option>
+    </select>
+     <small class="error" *ngIf="f['country'].touched && f['country'].invalid">
+          Country is required
+        </small>
+  </div>
+
+
+<!-- Row 3 -->
+
+  <div class="col-md-6 mb-3">
+    <label>Gender *</label><br>
+    <input type="radio" value="Male" formControlName="gender"> Male
+    <input type="radio" value="Female" formControlName="gender" class="ms-3"> Female
+    <input type="radio" value="Transgender" formControlName="gender" class="ms-3"> Transgender
+  </div>
+<small class="error" *ngIf="f['gender'].touched && f['gender'].invalid">
+          Gender is required
+        </small>
+  <div class="col-md-6 mb-3 mt-4">
+    <label>
+      <input type="checkbox" formControlName="isIndian">
+      Is Indian
+    </label>
+  </div>
+
+
+    <button class="btn btn-primary me-2" (click)="saveStudent()" type="button">
+      <i class="bi bi-save me-1"></i>
+      {{ isEditMode ? 'Update' : 'Save' }}
+    </button>
+
+    <button class="btn btn-secondary" (click)="resetForm()" type="button">
+      <i class="bi bi-arrow-counterclockwise me-1"></i>
+      Reset
+    </button>
+
+  </form>
+</div>
+
+
+<!-- Student List -->
+<div class="container mt-4 custom-card">
+  <h3 class="title">
+    <i class="bi bi-table me-2"></i>Student List
+  </h3>
+
+  <table class="table custom-table">
+    <thead>
+      <tr>
+        <th>Sl.No</th>
+        <th>Name</th>
+        <th>Mobile</th>
+        <th>D.O.B</th>
+        <th>Country</th>
+        <th>Gender</th>
+        <th>Is Indian</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let s of students; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ s.name }}</td>
+        <td>{{ s.mobile }}</td>
+        <td>{{ s.dob }}</td>
+        <td>{{ s.country }}</td>
+        <td>{{ s.gender }}</td>
+        <td>{{ s.isIndian ? 'Yes' : 'No' }}</td>
+        <td>
+          <button class="btn btn-warning btn-sm me-2" (click)="editStudent(s)">
+            <i class="bi bi-pencil-square"></i>
+          </button>
+          <button class="btn btn-danger btn-sm" (click)="deleteStudent(s.id)">
+            <i class="bi bi-trash-fill"></i>
+            
+          </button>
+        </td>
+      </tr>
+    </tbody>
+
+  </table>
+</div>
+<app-country-master
+  *ngIf="openCountry"
+  (closeModal)="openCountry = false">
+</app-country-master>
